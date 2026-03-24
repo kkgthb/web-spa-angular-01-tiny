@@ -36,6 +36,7 @@
     "karma-jasmine-html-reporter": "latest",
     "karma-junit-reporter": "latest",
     "storybook": "^8.6.12",
-    "typescript": "latest"
+    "typescript": "latest",
+    "vitest": "latest"
   }
 }
